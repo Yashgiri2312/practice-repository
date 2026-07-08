@@ -1,1 +1,4 @@
+<<<<<<< HEAD
 you only fail when you stop trying.
+difficult roads leads to beautiful destinations.
+>>>>>>> B1
